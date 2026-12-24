@@ -24,8 +24,8 @@
   "devDependencies": {
     "@iconify-json/bi": "^1.2.7",
     "@vitejs/plugin-vue": "^6.0.6",
-    "eslint-plugin-oxfmt": "^0.36.0",
-    "oxfmt": "^0.82.0",
+    "eslint-plugin-oxfmt": "^0.38.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.73.0",
     "unplugin-icons": "^24.0.0",
     "unplugin-vue-components": "^32.1.0",
